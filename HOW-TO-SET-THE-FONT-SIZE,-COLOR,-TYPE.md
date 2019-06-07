@@ -8,9 +8,9 @@ title: 'Chapter 3: More LP Models'
 header-includes:
 \captionsetup[table]{labelformat=empty}
 \captionsetup[figure]{labelformat=""}
-sansfont: Calibri Light             -- select the main type of font
-mainfont: Calibri Light             -- select the font inside chunks
-
+sansfont: Calibri Light       # select the main type of font
+mainfont: Calibri Light       # select the font inside chunks
+monofont: Times New Roman     #It will select the same type of font for the entire doc (if u select this one, no need the previous) 
 output:
   tufte::tufte_handout:
     citation_package: natbib
