@@ -1,8 +1,8 @@
 HOW TO SET THE HEADERS AND FOOTERS
-
+```
 \pagestyle
 \pagestyle{option}
-
+```
 The \pagestyle command changes the style from the current page on throughout the remainder of your document.
 
 The valid options are:
