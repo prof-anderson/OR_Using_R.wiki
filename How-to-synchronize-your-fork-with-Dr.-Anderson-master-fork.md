@@ -33,7 +33,7 @@ In this case, since I want to merge to my own branch I don't need to provide any
 There isn’t anything to compare.
 prof-anderson:master is up to date with all commits from monzarrate:master. Try switching the base for your comparison.
 
-3. Push the "switching the base" in order to see the "commits" that are not yet synchronized from the master(Dr. Anderson) and your master.
+3. Push the "compare across forks" switching the base" in order to see the "commits" that are not yet synchronized from the master(Dr. Anderson) and your master.
 
 4. This will allow you to complete the "pull request" and therefore commit all the changes pending to be updated in your won repository.
 
